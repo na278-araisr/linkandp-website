@@ -180,3 +180,6 @@ footer b{color:#fff;font-family:"Shippori Mincho B1",serif;font-size:17px}
 .hero.sm p{max-width:44em}
 .more{margin-top:28px}
 .more a{color:var(--blue);font-weight:700}
+
+/* buttons: always white text */
+.btn,.btn:visited,.art a.btn,.art a.btn:visited{color:#fff}
