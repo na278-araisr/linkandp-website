@@ -1,8 +1,72 @@
 [
-{"title":"訪問看護の離職対策は、一人訪問の不安を支える仕組みから","link":"https://note.com/major_bee4387/n/na682dcf39673","date":"2026-12-21","thumb":"https://assets.st-note.com/production/uploads/images/353037751/rectangle_large_type_2_c3d18a6e8bcb73134d6ad9b627a476f9.png?width=800","lead":"「新しく入った看護師が、一人で訪問に出るのを怖がっているようです」"},
-{"title":"病院のハラスメント対応、最初の48時間の動き方","link":"https://note.com/major_bee4387/n/n06f35bfb8511","date":"2026-12-18","thumb":"https://assets.st-note.com/production/uploads/images/351404090/rectangle_large_type_2_64e5cf7f408c9067c328cc31a7025b21.png?width=800","lead":"「職員からハラスメントの相談を受けました。まず何から手をつければいいのでしょうか」"},
-{"title":"問題職員の対応で、先に疲弊する管理職を守る5つの部品","link":"https://note.com/major_bee4387/n/ne1ae179585c4","date":"2026-12-16","thumb":"https://assets.st-note.com/production/uploads/images/350397346/rectangle_large_type_2_2e4d435c95870e1dbae549ec73a0c8d8.png?width=800","lead":"「問題職員への対応が長引くうちに、師長の表情が曇ってきた気がします」"},
-{"title":"問題職員への対応は、処分の前にやることで決まる","link":"https://note.com/major_bee4387/n/nbaccae12bc2a","date":"2026-12-14","thumb":"https://assets.st-note.com/production/uploads/images/349361110/rectangle_large_type_2_407166e6259c4239d06362e2367ced84.png?width=800","lead":"「何度注意しても直らない職員がいます。もう処分を考えるしかないのでしょうか」"},
-{"title":"職員が辞める理由を、本人の事情だけで終わらせない","link":"https://note.com/major_bee4387/n/n7d64f5cea9cd","date":"2026-12-11","thumb":"https://assets.st-note.com/production/uploads/images/347830498/rectangle_large_type_2_2b1ec0780d913746cb125a325e37aacc.png?width=800","lead":"「辞めた職員の理由は、また『一身上の都合』でした。結局、本人の問題だったのでしょうか」"},
-{"title":"看護師の早期離職は、内定から入職後90日で決まりやすい","link":"https://note.com/major_bee4387/n/n2b03739d33b2","date":"2026-12-09","thumb":"https://assets.st-note.com/production/uploads/images/346862372/rectangle_large_type_2_f07ade21c1d3f8887021f6577b6b0863.png?width=800","lead":"「やっと看護師が採用できたのに、数か月で辞めてしまいました。また募集からやり直しです」"}
+{
+"title": "訪問看護の離職対策は、一人訪問の不安を支える仕組みから",
+"link": "https://note.com/major_bee4387/n/na682dcf39673",
+"date": "2026-12-21",
+"thumb": "https://assets.st-note.com/production/uploads/images/353037751/rectangle_large_type_2_c3d18a6e8bcb73134d6ad9b627a476f9.png?width=800",
+"lead": "「新しく入った看護師が、一人で訪問に出るのを怖がっているようです」"
+},
+{
+"title": "病院のハラスメント対応、最初の48時間の動き方",
+"link": "https://note.com/major_bee4387/n/n06f35bfb8511",
+"date": "2026-12-18",
+"thumb": "https://assets.st-note.com/production/uploads/images/351404090/rectangle_large_type_2_64e5cf7f408c9067c328cc31a7025b21.png?width=800",
+"lead": "「職員からハラスメントの相談を受けました。まず何から手をつければいいのでしょうか」"
+},
+{
+"title": "問題職員の対応で、先に疲弊する管理職を守る5つの部品",
+"link": "https://note.com/major_bee4387/n/ne1ae179585c4",
+"date": "2026-12-16",
+"thumb": "https://assets.st-note.com/production/uploads/images/350397346/rectangle_large_type_2_2e4d435c95870e1dbae549ec73a0c8d8.png?width=800",
+"lead": "「問題職員への対応が長引くうちに、師長の表情が曇ってきた気がします」"
+},
+{
+"title": "問題職員への対応は、処分の前にやることで決まる",
+"link": "https://note.com/major_bee4387/n/nbaccae12bc2a",
+"date": "2026-12-14",
+"thumb": "https://assets.st-note.com/production/uploads/images/349361110/rectangle_large_type_2_407166e6259c4239d06362e2367ced84.png?width=800",
+"lead": "「何度注意しても直らない職員がいます。もう処分を考えるしかないのでしょうか」"
+},
+{
+"title": "職員が辞める理由を、本人の事情だけで終わらせない",
+"link": "https://note.com/major_bee4387/n/n7d64f5cea9cd",
+"date": "2026-12-11",
+"thumb": "https://assets.st-note.com/production/uploads/images/347830498/rectangle_large_type_2_2b1ec0780d913746cb125a325e37aacc.png?width=800",
+"lead": "「辞めた職員の理由は、また『一身上の都合』でした。結局、本人の問題だったのでしょうか」"
+},
+{
+"title": "看護師の早期離職は、内定から入職後90日で決まりやすい",
+"link": "https://note.com/major_bee4387/n/n2b03739d33b2",
+"date": "2026-12-09",
+"thumb": "https://assets.st-note.com/production/uploads/images/346862372/rectangle_large_type_2_f07ade21c1d3f8887021f6577b6b0863.png?width=800",
+"lead": "「やっと看護師が採用できたのに、数か月で辞めてしまいました。また募集からやり直しです」"
+},
+{
+"title": "看護師の求人に応募がない原因は、たいてい原稿の中身にある",
+"link": "https://note.com/major_bee4387/n/nfb0ecbd59ac2",
+"date": "2026-12-07",
+"thumb": "https://assets.st-note.com/production/uploads/images/345904214/rectangle_large_type_2_956fde5eed0370e87087277737f9bf8c.png?width=800",
+"lead": "「求人広告に費用をかけているのに、看護師からの応募が来ません。媒体を替えるべきでしょうか」"
+},
+{
+"title": "院長が現場を離れられないクリニックに足りない3つの仕組み",
+"link": "https://note.com/major_bee4387/n/n2a4d3aee48f0",
+"date": "2026-11-30",
+"thumb": "https://assets.st-note.com/production/uploads/images/342596174/rectangle_large_type_2_dd11a4857bc660012ba326b7f7be94b1.png?width=800",
+"lead": "「診療も経営も、結局ぜんぶ自分に回ってくる。院長が現場を離れられない」"
+},
+{
+"title": "冬の賞与を渡すとき、年末面談で最初に聞くこと",
+"link": "https://note.com/major_bee4387/n/nf0cffb77e12a",
+"date": "2026-11-28",
+"thumb": "https://assets.st-note.com/production/uploads/images/341701545/rectangle_large_type_2_7a9c126f56dc4433fd8bbcd84991a04f.png?width=800",
+"lead": "「年度末に辞める人が出そうで心配です。賞与を渡すこの時期に、何かできることはありませんか」"
+},
+{
+"title": "病院の人の問題は、たいてい人ではなく仕組みの穴にある",
+"link": "https://note.com/major_bee4387/n/nf87232c53288",
+"date": "2026-11-28",
+"thumb": "https://assets.st-note.com/production/uploads/images/341680891/rectangle_large_type_2_48eaae7efe789138802c580b2bf99ae1.png?width=800",
+"lead": "「辞める、もめる、育たない。人の問題が、形を変えて毎年出てくる」"
+}
 ]
