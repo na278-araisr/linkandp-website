@@ -183,3 +183,16 @@ footer b{color:#fff;font-family:"Shippori Mincho B1",serif;font-size:17px}
 
 /* buttons: always white text */
 .btn,.btn:visited,.art a.btn,.art a.btn:visited{color:#fff}
+
+/* illustrations & note */
+.cause-row{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:36px}
+.cause-row .cause{margin:0}
+@media(max-width:720px){.cause-row{grid-template-columns:minmax(0,1fr)}.cause-row .ill{max-width:320px;margin:0 auto}}
+.steps li svg{position:absolute;right:20px;top:18px;width:48px;height:48px}
+.steps li{padding-right:84px}
+.cta-side{display:grid;gap:18px}
+.cta-side .ill{max-width:300px;margin:0 auto}
+.card span small{display:block;font-weight:500;color:var(--sub);font-size:13px;margin-bottom:4px}
+.card span em{display:block;font-style:normal;font-weight:400;color:var(--sub);font-size:14px;margin-top:6px}
+#note .cards{margin-top:28px}
+.ill svg{width:100%;height:auto}
